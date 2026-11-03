@@ -84,4 +84,4 @@ Código sob licença MIT (arquivo `LICENSE`). Dados, fotos e figuras sob Creativ
 
 ## Como citar
 
-ALCÂNTARA, M. P. **Sistema embarcado de baixo custo para monitoramento da qualidade do ar em ambientes de ensino com registro em nuvem**. Orientador: Paulo Hugo Espirito Santo Lima. 2026. Trabalho de Conclusão de Curso (Engenharia Eletrônica) – Escola Politécnica de Pernambuco, Universidade de Pernambuco, Recife, 2026.
+ALCÂNTARA, M. P. **Sistema embarcado de baixo custo para monitoramento da qualidade do ar em ambientes de ensino com registro em nuvem**. Orientador: Paulo Hugo Espírito Santo Lima. 2026. Trabalho de Conclusão de Curso (Engenharia Eletrônica) – Escola Politécnica de Pernambuco, Universidade de Pernambuco, Recife, 2026.
