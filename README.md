@@ -18,6 +18,7 @@ analise/
   analise_degraus.py     leitura dos dados, relógio pelas âncoras NTP, Δ por degrau e pseudo-degraus
   gerar_figs_artigo.py   Figuras 1, 2 e 3 do artigo
   gerar_fig4_coluna.py   Figura 4 do artigo (índice nas duas salas)
+  analise_ocupacao.py    queda de cada bloco de aula contra o número de matriculados (Spearman)
 figuras/   figuras do artigo, como geradas pelos scripts
 fotos/     fotos usadas nas Figuras 1 e 3
 ```
@@ -76,6 +77,7 @@ Requer Python 3 com `numpy`, `matplotlib` e `Pillow`. Rode a partir da pasta rai
 pip install -r requirements.txt
 python analise/gerar_fig4_coluna.py
 python analise/gerar_figs_artigo.py
+python analise/analise_ocupacao.py
 ```
 
 ## Licença
