@@ -14,13 +14,21 @@ firmware/
 dados/
   planilha_completa_1710.csv   todas as linhas recebidas pela planilha em nuvem, de 29/09 a 17/10/2026
 analise/
-  contar_degraus.py      grade de horários das salas e contagem de degraus de ocupação
-  analise_degraus.py     leitura dos dados, relógio pelas âncoras NTP, Δ por degrau e pseudo-degraus
-  gerar_figs_artigo.py   Figuras 1, 2 e 3 do artigo
-  gerar_fig4_coluna.py   Figura 4 do artigo (índice nas duas salas)
-  analise_ocupacao.py    queda de cada bloco de aula contra o número de matriculados (Spearman)
+  contar_degraus.py            grade de horários das salas e contagem de degraus de ocupação
+  analise_degraus.py           leitura dos dados, relógio pelas âncoras NTP, Δ por degrau e pseudo-degraus
+  gerar_figs_artigo.py         Figuras 1, 2 e 4 do artigo (a Figura 3 é uma captura da página de situação)
+  gerar_fig5_horas.py          Figura 5 do artigo: índice nas duas salas, com horas, degraus e quedas
+  gerar_fig4_coluna.py         versão anterior do gráfico do índice (entregue em 14/11, substituída pela Figura 5)
+  analise_ocupacao.py          queda de cada bloco de aula contra o número de matriculados (Spearman)
+  teste_permutacao_regime.py   quedas fortes, taxa base, testes de permutação e comparação no mesmo regime de ar (Seção 4.4)
+  incerteza_gum.py             Tabela 3: incertezas padrão, combinada e expandida, segundo o GUM (Seção 4.1)
 figuras/   figuras do artigo, como geradas pelos scripts
-fotos/     fotos usadas nas Figuras 1 e 3
+  fig1a_diagrama.png, fig1b_prototipo.jpg   Figura 1
+  fig2_calibracao.png                       Figura 2
+  fig3_instalacoes.jpg                      Figura 4
+  fig5_indice_horas.png                     Figura 5
+  fig4_indice.png                           versão anterior do gráfico do índice
+fotos/     fotos usadas nas Figuras 1 e 4
 ```
 
 ## Hardware
@@ -71,13 +79,15 @@ Observações:
 
 ## Como reproduzir as análises
 
-Requer Python 3 com `numpy`, `matplotlib` e `Pillow`. Rode a partir da pasta raiz do repositório:
+Requer Python 3 com `numpy`, `matplotlib`, `Pillow` e `scipy`. Rode a partir da pasta raiz do repositório:
 
 ```
 pip install -r requirements.txt
-python analise/gerar_fig4_coluna.py
 python analise/gerar_figs_artigo.py
+python analise/gerar_fig5_horas.py
 python analise/analise_ocupacao.py
+python analise/teste_permutacao_regime.py
+python analise/incerteza_gum.py
 ```
 
 ## Licença
